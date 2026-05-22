@@ -1,0 +1,17 @@
+{
+  "name": "nostic-franchise-management",
+  "version": "1.0.0",
+  "description": "Internal POS + Stock + Analytics + AI Platform for Nostic Ice Cream",
+  "private": true,
+  "scripts": {
+    "install:all": "npm.cmd install --prefix backend && npm.cmd install --prefix frontend",
+    "dev:backend": "npm.cmd run dev --prefix backend",
+    "dev:frontend": "npm.cmd run dev --prefix frontend",
+    "dev": "concurrently \"npm.cmd run dev:backend\" \"npm.cmd run dev:frontend\"",
+    "seed": "npm.cmd run seed --prefix backend",
+    "build": "cd frontend && npm install && npm run build"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
